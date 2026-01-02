@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+Just trying out Github  
 <!--
 **DatBoiGinger/DatBoiGinger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
